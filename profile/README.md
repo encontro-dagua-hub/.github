@@ -2,82 +2,54 @@
   <img src="https://raw.githubusercontent.com/encontro-dagua-hub/.github/main/profile/logo-dark.png" alt="Encontro D'Água Hub Logo" width="240">
 
   # Encontro d'Água Hub
-  ### *Reflorestando o Digital com Dados, Inteligência Artificial, Automação e Tecnologia Sustentável*
+  ### *Laboratório Digital AI-Native · Dados, IA e Automação com foco em Tecnologia Acessível na Amazônia*
 
   <p align="center">
-    <strong>Estúdio & Consultoria AI-Native da Amazônia para o Mundo</strong> focada em descomplicar a tecnologia, estruturar dados, automatizar processos e construir presença digital com impacto real.
+    <strong>Laboratório digital</strong> criado por <strong><a href="https://github.com/lidimoura">Lídi Moura</a></strong> para projetar, testar e padronizar soluções com dados, inteligência artificial e automação. Validamos primeiro em projetos próprios e depois adaptamos, sob demanda, a pequenos negócios, comunidades e parcerias.
   </p>
 
   <p align="center">
-    <a href="https://calendar.app.google/xU6noRc9TU2J7TEL8">
-      <img src="https://img.shields.io/badge/Agendar_Diagnóstico-Google_Meet-4285F4?style=for-the-badge&logo=googlemeet&logoColor=white" alt="Agendar Diagnóstico">
-    </a>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdLue8fX9o01hXyaugFAaYLT9HNWL2ABvrIpaVydlaJWAW72Q/viewform">
-      <img src="https://img.shields.io/badge/Diagnóstico_360º-Brand_d'Água_&_Negócios-00A67E?style=for-the-badge&logo=googleforms&logoColor=white" alt="Formulário Norteador 360º">
-    </a>
-    <a href="https://wa.me/5541992557600">
-      <img src="https://img.shields.io/badge/WhatsApp_Business-(41)_99255--7600-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Business">
-    </a>
     <a href="https://www.linkedin.com/in/lidimoura/">
       <img src="https://img.shields.io/badge/LinkedIn-Lídi_Moura-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Lídi Moura">
+    </a>
+    <a href="https://link.encontrodagua.com">
+      <img src="https://img.shields.io/badge/Projeto_em_Produção-Link_d'Água-00A67E?style=for-the-badge" alt="Link d'Água">
+    </a>
+    <a href="https://calendar.app.google/xU6noRc9TU2J7TEL8">
+      <img src="https://img.shields.io/badge/Conversar-Google_Meet-4285F4?style=for-the-badge&logo=googlemeet&logoColor=white" alt="Agendar Conversa">
     </a>
   </p>
 </div>
 
 ---
 
-## 🌊 Sobre o Ecossistema & Identidade Brand d'Água
+## 🌊 Sobre o Laboratório Digital
 
-Inspirado na força, na biofilia e na fluidez do Encontro das Águas amazônico (Rios Negro e Solimões), o **Encontro d'Água Hub** foi fundado por **[Lídi Moura](https://github.com/lidimoura)** para unir **ciência humana (Psicologia & Customer Success)** e **engenharia de dados, IA e automação**. Nosso propósito — **Reflorestar o Digital** — é transformar códigos e planilhas complexas em soluções simples, acessíveis e humanas.
+Inspirado na confluência dos rios Negro e Solimões, o **Encontro d'Água Hub** funciona como um laboratório prático de engenharia de dados, IA aplicada e automação de processos (*"Reflorestar o Digital"*). Nosso foco é transformar ferramentas técnicas em soluções simples, documentadas e acessíveis.
 
-### 👩‍💻 Liderança & Reconhecimento Internacional (Pódio Duplo Consecutivo ONE)
-* 🏆 **1º Lugar (Líder Técnica Campeã) — Hackathon ONE G9** (Oracle + Alura + NoCountry): Arquitetura de dados, API REST em Python, modelo preditivo para energia solar e integração OCI (*PowerPolis / EnergiAI*).
-* 🥈 **2º Lugar (Líder Técnica Vice-Campeã) — Hackathon ONE G10** (Oracle + Alura + NoCountry): Arquitetura e deploy do **Mentoria Tech (Equipe 26)** — plataforma **trilíngue (PT / EN / ES)** de mentoria e empregabilidade com IA, vídeo pitch no Google Vids e cartão digital interativo no Link d'Água.
-* 🤖 **Criadora do Amazô.guia G10 & Link d'Água SaaS (`link.encontrodagua.com`):** Agente conversacional com RAG auditado sobre fontes públicas sanitizadas e plataforma SaaS de cartões digitais e QR Codes dinâmicos com **27 cartões ativos em produção** (16 clientes/parceiros externos e 11 ativos próprios e templates trilíngues).
-* 📊 **Engajamento Comunitário & Educação:** Voluntária na **Comunidade Power BI Manaus & Dados** (criação de trailer em Google Vids, pesquisa de satisfação estruturada e hub digital de acesso) e ex-Conselheira Criativa/Coordenadora da **Virada Sustentável Manaus** e voluntária em **São Paulo**.
-* 🎓 **Formação & Certificações:** Graduada em **Psicologia (UFAM)** · Especialização Técnica **Oracle Next Education (ONE G9, G10 & G11)** em Data Science, Python, ETL, Machine Learning, Agentes de IA e IA for Business · Dupla Certificação **Oracle Cloud Infrastructure (OCI Foundations & OCI AI Foundations Associate)** · **Power BI (Fundação Bradesco & Microsoft)** · **People Analytics & RH Estratégico com IA**.
-
----
-
-## 🧠 Arquitetura Hub OS & Os 4 Módulos de Solução
-
-O Hub é governado pelo **Hub OS** (`hub-os-nexus` + `hub-os-guIA`), garantindo segurança (LGPD/RLS), roteamento econômico de IA e entregas estruturadas no método **STAR**:
-
-```mermaid
-flowchart TD
-    NEXUS["🧠 hub-os-nexus\n(Governança, Dados, Planilhas & Regras de Ouro)"]
-    GUIA["🧭 hub-os-guIA\n(Metodologia Brand d'Água, Skills Portáteis & Cases STAR)"]
-    AMAZO["📚 amazo-guia-g10 & Mentoria Tech\n(Agentes RAG, Plataformas Trilíngues PT/EN/ES & Impacto)"]
-    AUTO["⚡ Google Apps Script + ClickUp + Supabase\n(Orquestração Operacional & CRM a Custo Sustentável)"]
-    
-    NEXUS <--> GUIA
-    NEXUS --> AMAZO
-    GUIA --> AUTO
-    AUTO --> CLIENTES["🚀 Soluções em Produção (Brand d'Água · Link d'Água · Streamlit/Power BI · Agentes IA)"]
-```
-
-| Módulo | Foco Principal | Entregáveis Práticos |
-| :--- | :--- | :--- |
-| 🎨 **Módulo A — Brand d'Água & Presença Digital** | Identidade de marca, semiótica e vitrine digital | • Diagnóstico 360º e Brand Book (*Brand d'Água*)<br>• **Cartão Digital + QR Code Dinâmico** ([link.encontrodagua.com](https://link.encontrodagua.com))<br>• **Pack de Figurinhas/Stickers WhatsApp**, Mascote, Mini-Trailers (Google Vids) e Landing Pages (`encontrodagua.com`) |
-| 📋 **Módulo B — Processos, CRM & Produtividade** | Organização operacional TDAH-friendly | • Estruturação de fluxos e pipelines no **ClickUp** e **Kommo CRM**<br>• Automações com **Google Apps Script**, **n8n** e **Google Workspace** |
-| 📊 **Módulo C — Dados, Gestão & BI** | Inteligência de negócios e controle acessível | • Modelagem de dados e planilhas inteligentes<br>• WebApps operacionais em **Streamlit** (ex.: controle de vendas diárias e relatórios mensais)<br>• Dashboards estratégicos em **Power BI** e pesquisas de satisfação |
-| 🤖 **Módulo D — IA Aplicada & Agentes RAG** | Atendimento inteligente e escala sustentável | • Agentes conversacionais com **RAG** sobre fontes de verdade sanitizadas<br>• Chatbots 24/7 (GPTMaker, Typebot, LangGraph, APIs Gemini/Claude/OpenAI) |
-
-> 🤝 **3 Modalidades de Atendimento:** **Ensinar** *(Mentoria prática)* · **Juntos** *(Co-piloto a 4 mãos)* · **Full Service** *(Entrega chave na mão com 3 meses de bônus no Link d'Água)*.
+### 👩‍💻 Fundadora & Liderança Técnica em Projetos
+* **Lídi Moura** — *Analista de Dados, IA e Automação Jr · Fundadora do Encontro d'Água Hub*
+* 🏆 **Hackathon ONE G9 (Equipe Campeã — 1º Lugar):** Atuação como líder técnica da equipe vencedora (Oracle + Alura + NoCountry), desenvolvendo modelo preditivo em Python, API REST e integração com Oracle Cloud Infrastructure (OCI).
+* 🥈 **Hackathon ONE G10 (Equipe 2º Lugar):** Atuação como líder técnica da Equipe 26 no desenvolvimento e deploy do projeto trilíngue (PT/EN/ES) *Mentoria Tech*, com documentação estruturada e vídeo pitch em Google Vids.
+* 📊 **Voluntariado Técnico:** Voluntária na **Comunidade Power BI Manaus** (pesquisa de satisfação em Google Forms, trailer em Google Vids e cartão digital interativo no Link d'Água) e histórico na **Virada Sustentável** (Manaus e São Paulo).
+* 🎓 **Formação & Certificações Verificadas:**
+  * Graduação em **Psicologia — Universidade Federal do Amazonas (UFAM)**
+  * Formação Técnica em **Data Science e AI for Tech — Oracle Next Education (ONE G9 & G10) + Alura**
+  * **Oracle Cloud Infrastructure (OCI) Foundations Associate** & **OCI AI Foundations Associate**
+  * **Análise de Dados no Power BI** & **IA na Prática** — Fundação Bradesco + Microsoft
 
 ---
 
-## 🌍 Compromisso de Impacto Social & ODS da ONU
+## 🛠️ O Que Construímos e Validamos no Laboratório
 
-Alinhado aos **Objetivos de Desenvolvimento Sustentável da ONU (ODS 4, 5, 8, 9, 10 e 17)**, o Encontro d'Água Hub mantém uma **Política Afirmativa de Impacto Social** com bolsas e descontos de **até 60% OFF** (avaliados e aprovados diretamente pela CEO) para:
-* Comunidades ribeirinhas, indígenas e quilombolas;
-* Empreendedores(as) pretos(as), mães e pais solo;
-* Pessoas neurodivergentes (TDAH / Autistas), PcD e comunidade LGBTQIAPN+;
-* ONGs, projetos socioambientais e negócios familiares comunitários.
+* **Link d'Água (`link.encontrodagua.com`):** Projeto próprio em produção de cartões digitais (landing pages leves) e QR Codes dinâmicos com Supabase.
+* **Amazô.guia G10:** Agente conversacional SDR com arquitetura RAG (*Retrieval-Augmented Generation*), citações baseadas em documentos públicos sanitizados e fallback multi-LLM, publicado em Streamlit.
+* **Hub OS (`hub-os-guIA` & `hub-os-nexus`) & Brand d'Água:** Conjunto de procedimentos portáteis em Markdown, templates de identidade visual/comunicação e automações em Google Apps Script integradas ao ClickUp para padronizar diagnóstico, requisitos, QA e documentação no método STAR.
+* **Consultoria & Projetos para Negócios Locais (Em andamento):** Planilhas de caixa automatizadas, interfaces em Streamlit para controle diário de vendas, pesquisas de satisfação com dashboards interativos e fluxos de atendimento (Kommo CRM, n8n, GPTMaker e Typebot).
 
 ---
 
-## 🛠️ Stack Tecnológico Oficial
+## 💻 Stack Tecnológico
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -92,14 +64,15 @@ Alinhado aos **Objetivos de Desenvolvimento Sustentável da ONU (ODS 4, 5, 8, 9,
 
 ---
 
-## 📬 Conecte-se com o Encontro d'Água Hub
+## 📬 Contato & Conexão
 
-* 🌐 **Ecossistema & Domínios Oficiais:** `encontrodagua.com` · `hub.encontrodagua.com` · [link.encontrodagua.com](https://link.encontrodagua.com)
-* 📋 **Formulário Norteador 360º (Plano de Negócio & Brand d'Água):** [Preencher Diagnóstico Online](https://docs.google.com/forms/d/e/1FAIpQLSdLue8fX9o01hXyaugFAaYLT9HNWL2ABvrIpaVydlaJWAW72Q/viewform)
-* 🗓️ **Agenda Oficial (Google Meet):** [calendar.app.google/xU6noRc9TU2J7TEL8](https://calendar.app.google/xU6noRc9TU2J7TEL8)
-* 💬 **WhatsApp Business:** [+55 (41) 99255-7600](https://wa.me/5541992557600)
-* 📧 **E-mail Corporativo:** [encontrodaguahub@gmail.com](mailto:encontrodaguahub@gmail.com)
+Aberto a conexões com equipes de Dados, IA e Automação, comunidades técnicas e parcerias de impacto social na Amazônia:
+
+* 🔗 **LinkedIn da Fundadora:** [linkedin.com/in/lidimoura](https://www.linkedin.com/in/lidimoura/)
+* 🌐 **Link d'Água (Vitrine em Produção):** [link.encontrodagua.com](https://link.encontrodagua.com)
+* 🗓️ **Agendar Conversa:** [calendar.app.google/xU6noRc9TU2J7TEL8](https://calendar.app.google/xU6noRc9TU2J7TEL8)
+* 📧 **E-mail:** [encontrodaguahub@gmail.com](mailto:encontrodaguahub@gmail.com)
 
 <div align="center">
-  <sub>© 2026 Encontro d'Água Hub · Fundado por Lídi Moura · Tecnologia acessível, governança de dados e impacto social.</sub>
+  <sub>Encontro d'Água Hub · Laboratório Digital criado por Lídi Moura · Manaus, AM.</sub>
 </div>
