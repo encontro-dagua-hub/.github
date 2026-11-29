@@ -33,9 +33,9 @@ Inspirado na confluência dos rios Negro e Solimões, o **Encontro d'Água Hub**
 * 🥈 **Hackathon ONE G10 (Equipe 2º Lugar):** Atuação como líder técnica da Equipe 26 no desenvolvimento e deploy do projeto trilíngue (PT/EN/ES) *Mentoria Tech*, com documentação estruturada e vídeo pitch em Google Vids.
 * 📊 **Voluntariado Técnico:** Voluntária na **Comunidade Power BI Manaus** (pesquisa de satisfação em Google Forms, trailer em Google Vids e cartão digital interativo no Link d'Água) e histórico na **Virada Sustentável** (Manaus e São Paulo).
 * 🎓 **Formação & Certificações Verificadas:**
+  * **Oracle Cloud Infrastructure (OCI) AI Foundations Associate** & **OCI Foundations Associate** (Certificada)
+  * Formação Técnica **Oracle Next Education + Alura:** **ONE G9** (Data Science — Concluído), **ONE G10** (AI for Tech — Concluído) e **ONE G11** (AI for Business — Em conclusão, com o Challenge *Taranis Black* entregue)
   * Graduação em **Psicologia — Universidade Federal do Amazonas (UFAM)**
-  * Formação Técnica em **Data Science e AI for Tech — Oracle Next Education (ONE G9 & G10) + Alura**
-  * **Oracle Cloud Infrastructure (OCI) Foundations Associate** & **OCI AI Foundations Associate**
   * **Análise de Dados no Power BI** & **IA na Prática** — Fundação Bradesco + Microsoft
 
 ---
