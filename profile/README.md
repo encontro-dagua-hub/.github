@@ -44,7 +44,7 @@ Inspirado na confluência dos rios Negro e Solimões, o **Encontro d'Água Hub**
 
 * **Link d'Água (`link.encontrodagua.com`):** Projeto próprio em produção de cartões digitais (landing pages leves) e QR Codes dinâmicos com Supabase.
 * **Amazô.guia G10:** Agente conversacional SDR com arquitetura RAG (*Retrieval-Augmented Generation*), citações baseadas em documentos públicos sanitizados e fallback multi-LLM, publicado em Streamlit.
-* **Hub OS (`hub-os-guIA` & `hub-os-nexus`) & Brand d'Água:** Conjunto de procedimentos portáteis em Markdown, templates de identidade visual/comunicação e automações em Google Apps Script integradas ao ClickUp para padronizar diagnóstico, requisitos, QA e documentação no método STAR.
+* **Hub OS (`hub-os-guIA` & `hub-os-nexus`) & Orquestrador Brand d'Água (Em produção):** Arquitetura serverless em **Google Apps Script** (com cofre *Script Properties*) que conecta **Google Forms + API Gemini 2.5 Flash / Groq + Google Drive API + ClickUp REST API** a custo zero, criando automaticamente pastas estruturadas de ativos da marca, diagnóstico consultivo com IA em Markdown e tarefas operacionais no ClickUp.
 * **Consultoria & Projetos para Negócios Locais (Em andamento):** Planilhas de caixa automatizadas, interfaces em Streamlit para controle diário de vendas, pesquisas de satisfação com dashboards interativos e fluxos de atendimento (Kommo CRM, n8n, GPTMaker e Typebot).
 
 ---
